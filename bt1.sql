@@ -23,8 +23,7 @@ SELECT
     Age, 
     Room_Number
 FROM Patients
-WHERE Age >= 0
-WITH CHECK OPTION;
+WHERE Age >= 0;
 
 UPDATE Reception_Patient_View
 SET Age = 31
